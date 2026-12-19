@@ -6,7 +6,7 @@
 
 A local AI assistant for asking questions about your documents, remembering facts you approve, and tracing citations back to their sources. Ollama runs the models on your device, while PostgreSQL and pgvector store chats, memories, and documents.
 
-[How it works](#how-it-works) · [Get started](#run-locally) · [Sample data](#try-it-with-sample-data) · [RAG evaluation](#rag-evaluation) · [Testing](#testing) · [Repository layout](#repository-layout)
+[How it works](#how-it-works) · [Memory and knowledge](#memory-and-knowledge) · [Get started](#run-locally) · [Sample data](#try-it-with-sample-data) · [RAG evaluation](#rag-evaluation) · [Testing](#testing) · [Repository layout](#repository-layout)
 
 </div>
 
@@ -32,6 +32,17 @@ flowchart LR
 ```
 
 Retrieval uses exact cosine similarity by default. Hybrid mode adds PostgreSQL full-text search and combines the two ranked lists with reciprocal rank fusion. [Architecture and data flow](docs/architecture.md)
+
+## Memory and knowledge
+
+- **Memory** stores facts and preferences you want to reuse across chats. Save a memory directly, or enable suggestions to queue user messages after a reply completes. In the review screen, process a queued message and approve any suggestion you want to keep.
+- **Knowledge** stores reference documents you add as text. LocalLLM splits each document into overlapping chunks, generates embeddings with Ollama in a batch, and stores the document and its chunks in PostgreSQL. Embeddings let the app find relevant passages by meaning.
+
+### As conversations grow
+
+PostgreSQL keeps the chat history. The sidebar loads 24 conversations at a time, and opening a conversation loads up to 40 messages. For each reply, LocalLLM considers up to 16 recent messages from that conversation and fits them and any retrieved excerpts into a context budget. Older conversations can be searched using PostgreSQL full-text search.
+
+A larger collection of memories and document chunks can increase retrieval time. Exact cosine search took **21.03 ms at p95** on 5,000 synthetic vectors in a database-only benchmark. End-to-end response time with a large chat history still needs its own benchmark. [Vector search benchmark](docs/evaluation.md#benchmark-pencarian-vektor)
 
 ## Run locally
 
