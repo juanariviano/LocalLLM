@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "memories_normalized_content_idx" ON "memories" USING btree (md5(lower(btrim(regexp_replace("content", '[[:space:]]+', ' ', 'g')))));

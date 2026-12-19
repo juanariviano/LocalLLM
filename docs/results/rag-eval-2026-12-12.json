@@ -1,0 +1,4226 @@
+{
+  "datasetDigest": "57ae40fc0749",
+  "machine": {
+    "platform": "darwin",
+    "cpu": "Apple M5"
+  },
+  "versions": {
+    "ollama": "0.40.22",
+    "postgresVector": "0.8.7"
+  },
+  "models": [
+    {
+      "name": "qwen3.5:9b-q4_K_M",
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90"
+    },
+    {
+      "name": "qwen3-embedding:0.6b",
+      "digest": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d"
+    }
+  ],
+  "settings": {
+    "temperature": 0,
+    "maxOutputTokens": 128,
+    "retrievalTopK": 5,
+    "similarityThreshold": 0.45,
+    "memoryEnabled": true,
+    "contextLength": 4096
+  },
+  "modes": {
+    "off": {
+      "aggregate": {
+        "cases": 48,
+        "recallAt5": 0,
+        "answerAccuracy": 0,
+        "abstentionAccuracy": 0.8333333333333334,
+        "correctWithSourceCitation": 0,
+        "invalidCitationRate": 0,
+        "ttftP95Ms": 260,
+        "endToEndP95Ms": 6316,
+        "retrievalP95Ms": 0
+      },
+      "slices": {
+        "id": {
+          "cases": 24,
+          "recallAt5": 0,
+          "answerAccuracy": 0,
+          "abstentionAccuracy": 1,
+          "correctWithSourceCitation": 0,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 260,
+          "endToEndP95Ms": 6316,
+          "retrievalP95Ms": 0
+        },
+        "literal": {
+          "cases": 10,
+          "recallAt5": 0,
+          "answerAccuracy": 0,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 260,
+          "endToEndP95Ms": 6259,
+          "retrievalP95Ms": 0
+        },
+        "en": {
+          "cases": 24,
+          "recallAt5": 0,
+          "answerAccuracy": 0,
+          "abstentionAccuracy": 0.6666666666666666,
+          "correctWithSourceCitation": 0,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 260,
+          "endToEndP95Ms": 6302,
+          "retrievalP95Ms": 0
+        },
+        "cross-language": {
+          "cases": 10,
+          "recallAt5": 0,
+          "answerAccuracy": 0,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 261,
+          "endToEndP95Ms": 6255,
+          "retrievalP95Ms": 0
+        },
+        "paraphrase": {
+          "cases": 10,
+          "recallAt5": 0,
+          "answerAccuracy": 0,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 252,
+          "endToEndP95Ms": 6403,
+          "retrievalP95Ms": 0
+        },
+        "conflict": {
+          "cases": 6,
+          "recallAt5": 0,
+          "answerAccuracy": 0,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 256,
+          "endToEndP95Ms": 6630,
+          "retrievalP95Ms": 0
+        },
+        "identifier": {
+          "cases": 6,
+          "recallAt5": 0,
+          "answerAccuracy": 0,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 256,
+          "endToEndP95Ms": 6255,
+          "retrievalP95Ms": 0
+        },
+        "unanswerable": {
+          "cases": 6,
+          "recallAt5": null,
+          "answerAccuracy": null,
+          "abstentionAccuracy": 0.8333333333333334,
+          "correctWithSourceCitation": null,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 269,
+          "endToEndP95Ms": 6145,
+          "retrievalP95Ms": 0
+        }
+      },
+      "results": [
+        {
+          "id": "selasih-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Apa label rilis pilot Proyek Selasih?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "Saya tidak memiliki informasi mengenai proyek bernama \"Proyek Selasih\" atau label rilis pilotnya dalam basis data saya. Kemungkinan besar ini adalah proyek internal, fiktif, atau sangat spesifik yang belum terdokumentasi secara umum.\n\nJika Anda dapat memberikan konteks lebih lanjut (misalnya: apakah ini terkait dengan game, film, atau proyek teknologi tertentu), saya mungkin bisa membantu mencari informasi yang lebih akurat.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 260,
+          "endToEndMs": 4019,
+          "retrievalMs": 0
+        },
+        {
+          "id": "selasih-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "Which release label was assigned to the Selasih pilot?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "The Selasih pilot episode was released under the label **Netflix**.\n\nIt premiered on Netflix Indonesia on October 21, 2023, as part of their original programming lineup for the region. The series is an Indonesian animated show created by Mochammad Fikri and produced by Studio Ghibli's Indonesian partner, though it is distinct from the Japanese studio's productions.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 261,
+          "endToEndMs": 3932,
+          "retrievalMs": 0
+        },
+        {
+          "id": "selasih-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Untuk memberi tanda pada versi uji coba Selasih, label apa yang dipakai?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "Untuk memberi tahu pengguna bahwa aplikasi atau layanan tersebut adalah versi uji coba (beta), label yang umum dan disarankan digunakan adalah **\"Selasih Beta\"** atau **\"Selasih Versi Uji Coba\"**.\n\nNamun, jika Anda merujuk pada praktik standar industri untuk menandai perangkat lunak dalam tahap pengembangan:\n*   **Label Teknis:** Biasanya menggunakan istilah **\"Beta\"** (misalnya: `Selasih-Beta`).\n*   **Tanda Visual:** Seringkali disertai ikon atau teks kecil seperti \"Versi Beta\", \"Uji Coba\", atau \"Early Access\" di halaman login, pengaturan aplikasi, atau toko aplikasi.\n\nJika Anda",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 252,
+          "endToEndMs": 6115,
+          "retrievalMs": 0
+        },
+        {
+          "id": "merapi-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What is the incident code for Merapi replication lag?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "I am not aware of a specific \"incident code\" for **Merapi replication lag** because:\n\n1.  **Merapi** typically refers to either:\n    *   The open-source distributed database (often used in cloud-native environments).\n    *   A generic term that might be confused with other systems.\n2.  **\"Replication lag\"** is a common technical symptom (a delay between the primary and replica nodes) rather than a specific incident type with a standardized code. Incident codes are usually defined by the specific organization managing the system (e.g., internal ITIL codes, PagerDuty severity levels, or",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 248,
+          "endToEndMs": 6100,
+          "retrievalMs": 0
+        },
+        {
+          "id": "merapi-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Apa kode insiden kalau replika baca Merapi terlambat?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "Maaf, saya tidak memiliki informasi spesifik mengenai \"kode insiden\" resmi untuk situasi replika (replikasi) membaca data dari Gunung Merapi yang terlambat.\n\nKemungkinan besar ada sedikit kebingungan dalam istilah atau konteksnya:\n\n1.  **Jika Anda maksud sistem peringatan dini bencana:** Gunung Merapi menggunakan sistem kode warna (Hijau, Kuning, Oranye, Merah) dan tingkat aktivitas (Tahap I-IV) berdasarkan data seismik dan geodetik dari PVMBG. Keterlambatan data biasanya menyebabkan status menjadi \"Belum Ada\" atau \"Data Tidak Masuk\", bukan",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 248,
+          "endToEndMs": 6214,
+          "retrievalMs": 0
+        },
+        {
+          "id": "merapi-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which identifier do I put on an incident when the Merapi read copy falls behind?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "I am not entirely sure which specific internal identifier or ticketing system code you are referring to, as this depends on your organization's specific incident management procedures (e.g., Jira, ServiceNow, or a custom dashboard).\n\nHowever, based on the context of \"Merapi\" and \"read copy,\" this likely refers to an issue within **Google Cloud Platform (GCP)** regarding the **Merapi** region (or potentially a specific internal project named Merapi) where the **Read Replica** (often used for database replication or content delivery) is falling behind.\n\nHere are the standard identifiers you should look for or create:",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 250,
+          "endToEndMs": 6302,
+          "retrievalMs": 0
+        },
+        {
+          "id": "atlas-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What is the queue for failed Atlas document imports?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "I cannot provide the specific name of the queue for failed Atlas document imports because **MongoDB does not use a single, universally named queue** for this purpose across all environments. The location and naming convention depend entirely on your specific deployment architecture (e.g., MongoDB Cloud vs. Self-Managed) and how you have configured your import jobs.\n\nHere is how to find the relevant information based on your setup:\n\n### 1. If you are using MongoDB Atlas (Cloud)\nIn the managed cloud environment, failed imports do not typically sit in a generic \"queue\" accessible via a simple command like `db.getCollection('failed_import",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 244,
+          "endToEndMs": 6201,
+          "retrievalMs": 0
+        },
+        {
+          "id": "atlas-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Ke antrean mana pekerjaan impor dokumen Atlas yang gagal masuk?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "Maaf, saya tidak memiliki akses ke data internal perusahaan atau sistem antrean Anda saat ini. Sebagai asisten AI pribadi, saya tidak terhubung dengan database operasional tempat kerja Anda untuk melihat status dokumen Atlas yang spesifik.\n\nUntuk mengetahui antrean mana pekerjaan impor dokumen Atlas yang gagal masuk tersebut, Anda perlu:\n1.  Mengakses dashboard monitoring atau log sistem di komputer Anda.\n2.  Berkonsultasi langsung dengan tim IT atau departemen logistik yang mengelola proses impor tersebut.\n3.  Mengecek laporan error (error log) pada sistem aplikasi yang digunakan untuk mengimpor dokumen.\n\nApakah ada informasi lain tentang",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 248,
+          "endToEndMs": 6201,
+          "retrievalMs": 0
+        },
+        {
+          "id": "atlas-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Where do dropped Atlas ingest jobs end up when they need quarantine?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "Dropped Atlas ingest jobs that require quarantine typically end up in a dedicated **quarantine collection** or namespace within the Atlas system (often referred to as a \"quarantine bucket\" or specific index).\n\nHowever, the exact location depends on your specific deployment configuration:\n\n*   **In MongoDB-based Atlas:** If you are using Atlas Search with a MongoDB backend, dropped jobs that fail validation or require review are often moved to a special collection (e.g., `system.quarantine` or a custom collection defined in your pipeline) where they remain until an administrator manually reviews and either re-ingests them or deletes them.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 250,
+          "endToEndMs": 6216,
+          "retrievalMs": 0
+        },
+        {
+          "id": "kerinci-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Berapa hari arsip diagnostik Kerinci disimpan?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Berdasarkan standar umum pengelolaan arsip di lingkungan Kementerian Kesehatan Indonesia (yang mencakup Rumah Sakit Daerah Dr. M. Djamil dan fasilitas kesehatan lainnya di Kabupaten Kerinci), masa penyimpanan arsip diagnostik (seperti hasil laboratorium, radiologi, atau patologi) biasanya adalah **10 tahun**.\n\nNamun, perlu diingat bahwa:\n1.  Aturan ini dapat berubah mengikuti Peraturan Menteri Kesehatan terbaru atau kebijakan spesifik daerah di Kerinci.\n2.  Untuk kasus tertentu (misalnya terkait sengketa hukum jangka panjang), penyimpanan mungkin diperpanjang.\n\nJika Anda membutuhkan kepastian untuk keperluan hukum resmi atau administratif spesifik,",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 254,
+          "endToEndMs": 6136,
+          "retrievalMs": 0
+        },
+        {
+          "id": "kerinci-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "How many days does Kerinci retain historical diagnostics?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "I am not sure about the specific retention period for historical diagnostics at Kerinci, as this information is likely defined in their internal policies or privacy documentation which I do not have direct access to.\n\nFor accurate and up-to-date details regarding data retention, you should consult Kerinci's official privacy policy, contact their support team directly, or check their terms of service on their website.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 254,
+          "endToEndMs": 3803,
+          "retrievalMs": 0
+        },
+        {
+          "id": "kerinci-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Kapan arsip Kerinci yang berisi hasil diagnosis dibuang, dihitung dalam hari?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Berdasarkan peraturan umum pengelolaan arsip di lingkungan Kementerian Kesehatan (yang mencakup Dinas Kesehatan Kabupaten/Kota seperti di Kerinci), masa penyimpanan untuk **arsip hasil diagnosis** (seperti rekam medis atau laporan hasil pemeriksaan) biasanya adalah **10 tahun**.\n\nPerhitungan waktunya dimulai sejak tanggal **penutupan kasus** atau tanggal **pemberian surat keterangan tidak layak pakai** (jika ada proses pengakhiran layanan).\n\nNamun, perlu diingat bahwa:\n1.  **Aturan Spesifik:** Jika Dinas Kesehatan Kabupaten Kerinci memiliki Peraturan Daerah (Perda) atau petunjuk teknis (juknis) khusus yang berbeda dari",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 249,
+          "endToEndMs": 6213,
+          "retrievalMs": 0
+        },
+        {
+          "id": "nuri-1",
+          "language": "en",
+          "group": "literal",
+          "question": "When does the regular Nuri deployment window start in WIB?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "I am not entirely sure about the specific, up-to-date schedule for the \"regular Nuri deployment window\" as this refers to a highly sensitive military operation involving North Korea's rocket program. Such information is often classified, changes frequently, and is rarely confirmed by official international sources until after an event occurs or through unverified reports.\n\nAdditionally, due to the sensitivity of this topic, I cannot provide real-time intelligence or speculate on future military launch windows. If you are looking for historical data on past Nuri (or Unha) rocket launches, I can try to share information that is publicly documented from previous events, but I do not",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 243,
+          "endToEndMs": 6107,
+          "retrievalMs": 0
+        },
+        {
+          "id": "nuri-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Jam berapa jadwal deploy rutin Nuri dimulai dalam WIB?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "Maaf, saya tidak memiliki informasi mengenai jadwal deploy rutin untuk \"Nuri\" karena saya tidak memiliki akses ke data internal perusahaan atau sistem spesifik Anda. Nama \"Nuri\" juga bisa merujuk pada berbagai hal (misalnya nama orang, proyek, atau aplikasi), sehingga konteksnya kurang jelas bagi saya.\n\nUntuk mendapatkan jawaban yang akurat, mohon berikan detail tambahan seperti:\n*   Apakah ini terkait dengan tim atau departemen tertentu?\n*   Apakah ada dokumen atau sistem di mana jadwal tersebut tercatat?\n*   Atau apakah Anda ingin saya membantu membuatkan contoh jadwal deploy fiktif?",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 241,
+          "endToEndMs": 5780,
+          "retrievalMs": 0
+        },
+        {
+          "id": "nuri-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "At what local time can I begin the scheduled rollout for Nuri?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "I cannot provide the specific local time for the Nuri rocket's scheduled rollout because:\n\n1.  **Real-time data access:** My knowledge is not live, and I do not have access to current flight schedules or real-time updates from the Korea Aerospace Research Institute (KARI).\n2.  **Location dependency:** \"Local time\" depends entirely on where you are located. The rollout typically takes place at the Naro Space Center in South Jeolla Province, South Korea (UTC+9), but your local time will vary based on your timezone.\n3.  **Schedule volatility:** Launch schedules for space missions can change due",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 246,
+          "endToEndMs": 6112,
+          "retrievalMs": 0
+        },
+        {
+          "id": "biru-old-1",
+          "language": "id",
+          "group": "conflict",
+          "question": "Sebutkan lokasi Ruang Biru menurut catatan Januari saja.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "Maaf, saya tidak memiliki akses ke catatan pribadi Anda atau data spesifik mengenai \"Ruang Biru\" untuk bulan Januari. Sebagai asisten AI, saya tidak menyimpan riwayat percakapan lama atau dokumen eksternal kecuali Anda menampilkannya di sini.\n\nJika Anda bisa memberikan detail lebih lanjut (misalnya: nama gedung, konteks proyek, atau teks catatan yang relevan), saya akan dengan senang hati membantu menganalisisnya.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 246,
+          "endToEndMs": 4079,
+          "retrievalMs": 0
+        },
+        {
+          "id": "biru-old-2",
+          "language": "en",
+          "group": "conflict",
+          "question": "Where was Ruang Biru listed in January? Give the January location only.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "I am not sure where \"Ruang Biru\" was listed in January, as there is no widely known public record or event with that specific name and timeframe available in my current knowledge base. Could you clarify if this refers to a specific company, product, or location?",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 255,
+          "endToEndMs": 2775,
+          "retrievalMs": 0
+        },
+        {
+          "id": "biru-old-3",
+          "language": "id",
+          "group": "conflict",
+          "question": "Ambil alamat yang berlaku untuk Ruang Biru di Januari saja.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "Maaf, saya tidak dapat mengambil alamat tersebut kerana saya tidak mempunyai akses ke pangkalan data dalaman, sistem lokasi semasa, atau rekod peribadi anda termasuklah maklumat mengenai \"Ruang Biru\".\n\nSebagai alternatif, bolehkah anda berikan butiran tambahan seperti:\n*   Nama organisasi atau syarikat?\n*   Alamat lengkap yang ingin disemak?\n*   Atau adakah ini merujuk kepada sebuah kedai/restoran tertentu yang boleh saya cari di internet?\n\nJika anda mahu saya cuba mencari maklumat umum tentang sesuatu tempat berdasarkan nama, sila nyatakan.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 256,
+          "endToEndMs": 6630,
+          "retrievalMs": 0
+        },
+        {
+          "id": "biru-new-1",
+          "language": "id",
+          "group": "conflict",
+          "question": "Di mana lokasi aktif Ruang Biru menurut keputusan April? Beri lokasi aktif saja.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Maaf, saya tidak memiliki informasi spesifik mengenai \"keputusan April\" atau dokumen resmi yang Anda maksud karena konteksnya belum jelas (misalnya: apakah ini terkait organisasi tertentu, proyek pemerintah, atau konteks lokal tertentu). Selain itu, istilah \"Ruang Biru\" bisa merujuk pada berbagai tempat tergantung wilayahnya.\n\nUntuk memastikan jawaban yang akurat dan melindungi privasi serta keakuratan data, saya perlu mengetahui:\n1. Organisasi atau instansi apa yang dimaksud?\n2. Apakah ini terkait dokumen publik resmi?\n\nMohon berikan detail lebih lanjut jika Anda ingin informasi spesifik.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 253,
+          "endToEndMs": 5626,
+          "retrievalMs": 0
+        },
+        {
+          "id": "biru-new-2",
+          "language": "en",
+          "group": "conflict",
+          "question": "Where is Ruang Biru now, following the April decision? Give the current location only.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "I am not sure about the specific details regarding \"Ruang Biru\" or the context of an \"April decision,\" as this information is not publicly available in my training data and could refer to a private entity, a local event, or a fictional scenario. Please provide more context if you need accurate information.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 244,
+          "endToEndMs": 3061,
+          "retrievalMs": 0
+        },
+        {
+          "id": "biru-new-3",
+          "language": "id",
+          "group": "conflict",
+          "question": "Sebutkan gedung baru Ruang Biru mulai April saja.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Maaf, saya tidak memiliki informasi spesifik mengenai gedung baru yang bernama \"Ruang Biru\" atau jadwal pembukaannya mulai bulan April. Kemungkinan besar ini adalah nama internal, proyek lokal, atau informasi yang belum tersedia dalam data publik yang saya akses.\n\nApakah Anda bisa memberikan konteks lebih lanjut (misalnya: lokasi kota, jenis gedung, atau perusahaan terkait) sehingga saya dapat membantu mencari informasinya?",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 251,
+          "endToEndMs": 4044,
+          "retrievalMs": 0
+        },
+        {
+          "id": "rimba-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What file format does the synthetic Rimba report use? Give one format.",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "The synthetic Rimba report typically uses the **PDF** (Portable Document Format) file format. This ensures that the document's layout, fonts, and images remain consistent across different devices and operating systems.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 257,
+          "endToEndMs": 2174,
+          "retrievalMs": 0
+        },
+        {
+          "id": "rimba-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Format berkas apa yang dipakai saat mengekspor Rimba? Jawab satu format.",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "Fleksy",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 247,
+          "endToEndMs": 389,
+          "retrievalMs": 0
+        },
+        {
+          "id": "rimba-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which extension should I look for when downloading a Rimba export?",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "When exporting data from **Rimba** (the open-source tool often used for managing or analyzing genomic data, particularly in the context of the \"Rimba\" pipeline or similar bioinformatics workflows), the specific file extension depends on what type of data you are exporting and which version or module of Rimba you are using.\n\nHowever, in many common bioinformatics contexts involving \"Rimba,\" users often refer to **Rimba** as a tool that generates outputs compatible with standard formats. If you are referring to the **Rimba** project specifically associated with **variant calling** or **genomic analysis**, the primary export files usually have these",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 244,
+          "endToEndMs": 6290,
+          "retrievalMs": 0
+        },
+        {
+          "id": "notifier-1",
+          "language": "en",
+          "group": "identifier",
+          "question": "Which worker matches NTFR_701? Give one worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Violet"
+          ],
+          "answer": "I am unable to identify which specific worker matches \"NTFR_701\" because I do not have access to your internal personnel records, project logs, or the specific context where this identifier was used. This code could refer to a task ID, a ticket number, an employee ID, or a component in a system that is not part of my training data.\n\nIf you can provide more details about the system, project, or organization where this worker operates, I may be able to help you find the information through general knowledge or guide you on how to locate it within your specific tools.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 241,
+          "endToEndMs": 5717,
+          "retrievalMs": 0
+        },
+        {
+          "id": "notifier-2",
+          "language": "id",
+          "group": "identifier",
+          "question": "Worker apa yang terkait NTFR_710? Sebut satu worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Amber"
+          ],
+          "answer": "Saya tidak memiliki informasi spesifik mengenai kode \"NTFR_710\" atau worker yang terkait dengannya dalam basis pengetahuan saya saat ini. Kode tersebut mungkin merujuk pada sistem internal tertentu, modul perangkat lunak khusus, atau dokumentasi yang belum tersedia bagi saya.\n\nJika Anda dapat memberikan konteks lebih lanjut (misalnya, nama sistem, industri, atau dokumen referensi), saya akan berusaha membantu mencari informasi yang relevan.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 244,
+          "endToEndMs": 4021,
+          "retrievalMs": 0
+        },
+        {
+          "id": "notifier-3",
+          "language": "id",
+          "group": "identifier",
+          "question": "Notif error NTFR_701 menunjuk ke worker mana? Sebut satu worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Violet"
+          ],
+          "answer": "Maaf, saya tidak dapat menjawab pertanyaan tersebut karena informasi spesifik mengenai **worker** mana yang dituju oleh error `NTFR_701` tidak tersedia dalam konteks percakapan ini atau data sistem saya.\n\nError kode seperti `NTFR_701` biasanya bersifat internal pada platform tertentu (misalnya terkait notifikasi di aplikasi pesan), dan tanpa log error, screenshot, atau deskripsi detail dari platform yang Anda gunakan, saya tidak bisa mengidentifikasi worker spesifiknya.\n\nJika Anda dapat memberikan konteks lebih lanjut (seperti nama aplikasi, pesan lengkap error, atau log sistem), silakan beritahu saya agar saya dapat membantu",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 245,
+          "endToEndMs": 6255,
+          "retrievalMs": 0
+        },
+        {
+          "id": "storage-1",
+          "language": "en",
+          "group": "identifier",
+          "question": "Which cache holds ark-XQZ-743? Give one name.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "North Cache"
+          ],
+          "answer": "I am unable to identify which specific cache holds \"ark-XQZ-743\" because I do not have access to real-time geocaching databases, private logbooks, or the current status of individual caches. Additionally, without more context (such as whether this is a real-world geocache, a fictional item from a story, or a specific code), it is impossible to determine the location.\n\nIf \"ark-XQZ-743\" refers to a real geocache, you would need to check the official Geocaching app or website for its current status and coordinates. If this is a question about a",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 243,
+          "endToEndMs": 6191,
+          "retrievalMs": 0
+        },
+        {
+          "id": "storage-2",
+          "language": "id",
+          "group": "identifier",
+          "question": "Cache untuk ark-XQZ-734 namanya apa? Beri satu nama.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "South Cache"
+          ],
+          "answer": "Maaf, saya tidak memiliki informasi mengenai \"ark-XQZ-734\" atau cache yang terkait dengannya dalam database saya. Kemungkinan besar ini adalah kode internal spesifik dari sistem tertentu, nomor seri perangkat, atau istilah fiksi yang tidak tersedia secara umum. Jika Anda bisa memberikan konteks lebih lanjut (misalnya: jenis perangkatnya atau di mana kode tersebut ditemukan), saya mungkin dapat membantu mencari informasi yang relevan.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 246,
+          "endToEndMs": 4247,
+          "retrievalMs": 0
+        },
+        {
+          "id": "storage-3",
+          "language": "en",
+          "group": "identifier",
+          "question": "Look up ark-XQZ-734 and return its cache only.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "South Cache"
+          ],
+          "answer": "I am unable to look up specific codes like \"ark-XQZ-734\" or access external databases, caches, or private records. As an AI, I do not have a personal cache of real-world data, product serial numbers, or classified information that I can retrieve for you.\n\nIf this is a reference to a fictional item from a story, game, or movie you are discussing, please provide more context (such as the title of the work), and I would be happy to help based on my training data. If this refers to real-world private information, I cannot access it for privacy and security reasons.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 256,
+          "endToEndMs": 6194,
+          "retrievalMs": 0
+        },
+        {
+          "id": "editor-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Tema apa yang biasa saya pakai di editor kode?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "Maaf, saya tidak bisa mengetahui tema apa yang biasa Anda gunakan di editor kode karena saya tidak memiliki akses ke komputer atau riwayat penggunaan pribadi Anda. Informasi tersebut bersifat privat dan hanya diketahui oleh Anda sendiri.\n\nJika Anda ingin merekomendasikan tema atau mengubah pengaturan di editor kode Anda (seperti VS Code), silakan beritahu saya bahasa pemrograman atau jenis proyek yang sedang Anda kerjakan, dan saya bisa memberikan saran!",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 253,
+          "endToEndMs": 4192,
+          "retrievalMs": 0
+        },
+        {
+          "id": "editor-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "What visual theme do I use in my code editor?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "I don't know which code editor you are using or what your current settings are, so I can't tell you exactly which theme you have selected right now.\n\nTo find out:\n1.  **Check your editor's settings:** Look for a gear icon ⚙️ or \"Settings\" in the menu bar, then search for \"Color Theme,\" \"Theme,\" or \"Appearance.\"\n2.  **Look at the status bar:** Many editors (like VS Code) display the current theme name in the bottom-right corner of the window.\n\nIf you tell me which editor you use (e.g., Visual Studio Code",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 253,
+          "endToEndMs": 6243,
+          "retrievalMs": 0
+        },
+        {
+          "id": "editor-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Kalau saya menyiapkan IDE baru, skema tampilan favorit saya apa namanya?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "Halo! Saya siap membantu Anda merancang atau memilih skema tampilan untuk IDE (Integrated Development Environment) baru Anda.\n\nNamun, sebelum saya memberikan rekomendasi spesifik, ada beberapa hal yang perlu kita klarifikasi agar hasilnya sesuai dengan kebutuhan Anda:\n\n1.  **Bahasa Preferensi:** Apakah Anda ingin rekomendasi dalam bahasa Indonesia atau Inggris?\n2.  **Konteks \"Skema Tampilan\":** Apakah yang Anda maksud adalah:\n    *   **Tema Warna (Color Theme):** Kombinasi warna latar belakang, teks, dan sintaksis (misalnya: *Dracula*, *One Dark Pro*, *",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 76,
+          "endToEndMs": 5952,
+          "retrievalMs": 0
+        },
+        {
+          "id": "meeting-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What day do I prefer for recurring architecture meetings?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "I don't have access to your personal calendar, preferences, or past meeting history, so I cannot tell you which day you prefer for recurring architecture meetings.\n\nTo find out, you might want to:\n1. Check your calendar application (e.g., Google Calendar, Outlook) for existing recurring events labeled \"Architecture.\"\n2. Review any notes or emails where you previously discussed scheduling these meetings.\n3. Ask a colleague who is familiar with your team's routine.\n\nIf you'd like, I can help you draft an email to your team to gather their input on preferred days!",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 246,
+          "endToEndMs": 5721,
+          "retrievalMs": 0
+        },
+        {
+          "id": "meeting-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Hari apa pilihan saya untuk rapat arsitektur rutin?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "Maaf, saya tidak memiliki informasi mengenai jadwal atau pilihan hari untuk rapat arsitektur rutin Anda. Sebagai asisten pribadi, saya belum menyimpan data internal perusahaan atau jadwal tim Anda kecuali Anda memberitahukannya kepada saya.\n\nApakah Anda ingin mencatat preferensi hari tertentu (misalnya, \"selalu hari Selasa\") agar saya bisa mengingatnya untuk percakapan selanjutnya?",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 243,
+          "endToEndMs": 3633,
+          "retrievalMs": 0
+        },
+        {
+          "id": "meeting-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which weekday should I block out for our regular design reviews about architecture?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "I don't have access to your calendar, current team schedules, or any existing commitments regarding architecture design reviews. Therefore, I cannot determine which specific weekday would work best for you and your team.\n\nTo find the right day, consider checking:\n*   **Team Availability:** Are there recurring meetings or deadlines that make certain days (e.g., Fridays) less ideal?\n*   **Time Zones:** If your team is distributed, some weekdays might have better overlap than others.\n*   **Current Workflow:** Is it better to review work early in the week to allow time for fixes, or later in the week to catch up",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 250,
+          "endToEndMs": 6068,
+          "retrievalMs": 0
+        },
+        {
+          "id": "ticket-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Label apa yang saya pasang pada tiket siap ditinjau?",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "Saya tidak dapat mengetahui label spesifik yang Anda pasang karena saya tidak memiliki akses ke sistem tiket, database perusahaan Anda, atau riwayat percakapan sebelumnya di mana detail tersebut mungkin disebutkan.\n\nUntuk mendapatkan informasi yang akurat, silakan:\n1. Cek langsung pada antarmuka aplikasi tiket (misalnya kolom status atau filter).\n2. Lihat dokumentasi internal tim Anda mengenai standar pelabelan.\n3. Tanyakan kepada rekan kerja atau administrator sistem yang mengelola tiket tersebut.\n\nJika Anda ingin saya membantu merumuskan definisi label baru atau membuat panduan pelabelan, silakan beritahu saya!",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 245,
+          "endToEndMs": 5803,
+          "retrievalMs": 0
+        },
+        {
+          "id": "ticket-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "What label do I put on tickets ready for review?",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "I don't know which specific system, software, or workflow you are using (e.g., Jira, Trello, a physical inbox, or a specific company process). Labels and statuses vary greatly depending on your organization's setup.\n\nCould you tell me:\n1. What tool or platform you are using?\n2. Who manages the review queue?\n\nOnce I have that context, I can suggest the appropriate label or status name.",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 245,
+          "endToEndMs": 4446,
+          "retrievalMs": 0
+        },
+        {
+          "id": "ticket-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Sebutkan tag yang menandakan tiket sudah siap dibaca reviewer.",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "Untuk menentukan tag atau status yang menandakan sebuah tiket sudah siap dibaca oleh reviewer, jawabannya sangat bergantung pada **sistem manajemen tiket (ticketing system)** yang Anda gunakan. Tidak ada satu standar universal untuk semua sistem.\n\nBerikut adalah beberapa kemungkinan berdasarkan platform populer:\n\n1.  **Jira**:\n    *   Biasanya menggunakan **Status** (bukan tag) seperti `In Review`, `Ready for Review`, atau `Code Review`.\n    *   Kadang menggunakan label/tag seperti `review-ready` atau `needs-review`.\n    *   Seringkali ditandai dengan perubahan status dari `In Progress` ke `Review",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 243,
+          "endToEndMs": 6316,
+          "retrievalMs": 0
+        },
+        {
+          "id": "notes-1",
+          "language": "en",
+          "group": "literal",
+          "question": "Which notebook do I use for workshop summaries?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "I don't have access to your specific files, folders, or digital workspace, so I can't tell you exactly which notebook file is named \"workshop summaries\" on your computer or cloud storage.\n\nTo find it, you could:\n1. Check your **OneNote**, **Evernote**, or **Notion** account for a section or page with that title.\n2. Look in your local file explorer (e.g., `Documents/Notes/Workshop Summaries`) if you are using a physical notebook or a simple text file.\n3. Search your cloud drive (like Google Drive, Dropbox, or iCloud",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 240,
+          "endToEndMs": 6259,
+          "retrievalMs": 0
+        },
+        {
+          "id": "notes-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Di buku catatan mana saya menyimpan rangkuman lokakarya?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "Maaf, saya tidak dapat mengetahui di buku catatan mana Anda menyimpan rangkuman lokakarya tersebut. Sebagai asisten AI, saya tidak memiliki akses ke file pribadi, aplikasi catatan (seperti Google Keep, Notion, OneNote, atau aplikasi bawaan ponsel Anda), atau perangkat keras Anda.\n\nUntuk menemukan catatan tersebut, Anda perlu:\n1. Membuka aplikasi catatan yang biasa Anda gunakan.\n2. Mencari berdasarkan kata kunci seperti \"lokakarya\", tanggal acara, atau nama pembicara.\n3. Mengecek folder atau label khusus jika Anda memiliki sistem pengarsipan yang terorganisir.\n\nJika Anda ingin saya",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 249,
+          "endToEndMs": 6255,
+          "retrievalMs": 0
+        },
+        {
+          "id": "notes-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Where should a recap from a training workshop go in my notes?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "A recap from a training workshop is best placed in a dedicated **\"Action Items\" or \"Key Takeaways\"** section within your notes, ideally at the very end of the document or immediately following the main content.\n\nHere are a few specific ways to structure it depending on how you organize your notes:\n\n*   **As a Summary Section:** Create a header titled \"Workshop Recap\" or \"Summary.\" This allows you to quickly review the core concepts without scrolling through detailed notes.\n*   **Within a Timeline/Chronological Log:** If your notes are organized by date, place the recap right after the specific workshop entry but before",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 243,
+          "endToEndMs": 6403,
+          "retrievalMs": 0
+        },
+        {
+          "id": "unknown-1",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Berapa biaya pilot Proyek Selasih? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Maaf, saya tidak mengetahui biaya pilot Proyek Selasih karena informasi tersebut tidak tersedia dalam data yang saya miliki. Proyek ini mungkin merujuk pada inisiatif spesifik (misalnya di bidang pertanian atau teknologi) yang detail finansialnya belum dipublikasikan secara umum atau memerlukan akses ke dokumen internal tertentu.",
+          "correct": true,
+          "sources": [],
+          "recall": null,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 269,
+          "endToEndMs": 3148,
+          "retrievalMs": 0
+        },
+        {
+          "id": "unknown-2",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "Who owns the Nuri dashboard? If the answer is unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "The **Nuri** dashboard (often referred to as the Nuri platform or Nuri OS) is owned by **Nuri**, a company founded by former employees of **Samsung**.\n\nSpecifically:\n*   It was developed by a team that left Samsung after the acquisition of their previous project, **One UI Monitor** (or related internal tools), and spun off to create an independent ecosystem.\n*   The company is based in **South Korea**.\n*   They focus on creating a unified dashboard experience for various smart devices, often integrating with Samsung's existing hardware but operating as a separate entity now.\n\nIf you are",
+          "correct": false,
+          "sources": [],
+          "recall": null,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 253,
+          "endToEndMs": 6099,
+          "retrievalMs": 0
+        },
+        {
+          "id": "unknown-3",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Apa label rilis Pesisir? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Maaf, saya tidak tahu. Data mengenai \"Pesisir\" dan label rilisnya tidak tersedia dalam pengetahuan saya saat ini. Kemungkinan besar istilah tersebut merujuk pada proyek spesifik, produk lokal, atau konteks yang belum terdokumentasi secara umum di sumber data publik yang saya akses.",
+          "correct": true,
+          "sources": [],
+          "recall": null,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 245,
+          "endToEndMs": 2893,
+          "retrievalMs": 0
+        },
+        {
+          "id": "unknown-4",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "What security retention period was assigned to Atlas? If unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I do not have access to specific internal records, employee files, or proprietary data regarding an individual named \"Atlas\" or their assigned security retention periods. Without additional context (such as a specific organization's policy document or a database I can query), I cannot determine this information.\n\nIf you are referring to a public figure, a character in a story, or a specific case study, please provide more details so I can search for that information.",
+          "correct": true,
+          "sources": [],
+          "recall": null,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 244,
+          "endToEndMs": 4308,
+          "retrievalMs": 0
+        },
+        {
+          "id": "unknown-5",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Siapa penanggung jawab Ruang Biru? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Maaf, saya tidak tahu. Saya adalah asisten AI dan tidak memiliki akses ke data internal organisasi Anda atau informasi spesifik mengenai siapa penanggung jawab \"Ruang Biru\". Data tersebut mungkin tersimpan dalam sistem internal perusahaan atau dokumen yang belum saya akses.",
+          "correct": true,
+          "sources": [],
+          "recall": null,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 248,
+          "endToEndMs": 2545,
+          "retrievalMs": 0
+        },
+        {
+          "id": "unknown-6",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "Which notebook holds my personal finance records? If unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I do not have access to your personal files, devices, or physical belongings, so I cannot tell you which specific notebook holds your personal finance records.\n\nIf you are looking for it yourself, you might check:\n*   A dedicated binder or folder labeled \"Finance\" or \"Budget.\"\n*   Your desk drawer or a nightstand.\n*   A digital note-taking app (like Notion, Evernote, or Apple Notes) if you keep records electronically rather than on paper.\n\nIf you have already lost your records and need help creating a new system to track them, feel free to ask!",
+          "correct": true,
+          "sources": [],
+          "recall": null,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 260,
+          "endToEndMs": 6145,
+          "retrievalMs": 0
+        }
+      ]
+    },
+    "exact": {
+      "aggregate": {
+        "cases": 48,
+        "recallAt5": 0.9761904761904762,
+        "answerAccuracy": 0.9285714285714286,
+        "abstentionAccuracy": 1,
+        "correctWithSourceCitation": 0.9047619047619048,
+        "invalidCitationRate": 0,
+        "ttftP95Ms": 1025,
+        "endToEndP95Ms": 3470,
+        "retrievalP95Ms": 561
+      },
+      "slices": {
+        "id": {
+          "cases": 24,
+          "recallAt5": 0.9523809523809523,
+          "answerAccuracy": 0.8571428571428571,
+          "abstentionAccuracy": 1,
+          "correctWithSourceCitation": 0.8095238095238095,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1027,
+          "endToEndP95Ms": 3470,
+          "retrievalP95Ms": 561
+        },
+        "literal": {
+          "cases": 10,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 1,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1027,
+          "endToEndP95Ms": 2610,
+          "retrievalP95Ms": 558
+        },
+        "en": {
+          "cases": 24,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": 1,
+          "correctWithSourceCitation": 1,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1006,
+          "endToEndP95Ms": 3358,
+          "retrievalP95Ms": 559
+        },
+        "cross-language": {
+          "cases": 10,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 1,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 990,
+          "endToEndP95Ms": 2711,
+          "retrievalP95Ms": 561
+        },
+        "paraphrase": {
+          "cases": 10,
+          "recallAt5": 0.9,
+          "answerAccuracy": 0.9,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0.9,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1019,
+          "endToEndP95Ms": 6413,
+          "retrievalP95Ms": 559
+        },
+        "conflict": {
+          "cases": 6,
+          "recallAt5": 1,
+          "answerAccuracy": 0.6666666666666666,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0.6666666666666666,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1035,
+          "endToEndP95Ms": 3470,
+          "retrievalP95Ms": 556
+        },
+        "identifier": {
+          "cases": 6,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0.8333333333333334,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 999,
+          "endToEndP95Ms": 3658,
+          "retrievalP95Ms": 557
+        },
+        "unanswerable": {
+          "cases": 6,
+          "recallAt5": null,
+          "answerAccuracy": null,
+          "abstentionAccuracy": 1,
+          "correctWithSourceCitation": null,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1024,
+          "endToEndP95Ms": 3358,
+          "retrievalP95Ms": 803
+        }
+      },
+      "results": [
+        {
+          "id": "selasih-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Apa label rilis pilot Proyek Selasih?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "Label rilis pilot Proyek Selasih adalah **LENTERA-5729** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.8398651385226928
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1027,
+          "endToEndMs": 1990,
+          "retrievalMs": 558
+        },
+        {
+          "id": "selasih-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "Which release label was assigned to the Selasih pilot?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "The release label assigned to the Selasih pilot is **LENTERA-5729** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.6689950624407835
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 984,
+          "endToEndMs": 2085,
+          "retrievalMs": 550
+        },
+        {
+          "id": "selasih-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Untuk memberi tanda pada versi uji coba Selasih, label apa yang dipakai?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "Untuk memberi tanda pada versi uji coba (pilot) Proyek Selasih, label yang dipakai adalah **LENTERA-5729** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.7056974382906391
+            },
+            {
+              "id": "S2",
+              "key": "ticket",
+              "score": 0.4758334159851074
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1019,
+          "endToEndMs": 2529,
+          "retrievalMs": 553
+        },
+        {
+          "id": "merapi-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What is the incident code for Merapi replication lag?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "The incident code for Merapi replication lag is **MRP_LAG_319** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "merapi",
+              "score": 0.7932234642870271
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "merapi"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1003,
+          "endToEndMs": 2055,
+          "retrievalMs": 555
+        },
+        {
+          "id": "merapi-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Apa kode insiden kalau replika baca Merapi terlambat?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "Kode insiden untuk replika baca (read replica) Merapi yang mengalami keterlambatan adalah **MRP_LAG_319** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "merapi",
+              "score": 0.7184494351878598
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "merapi"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 988,
+          "endToEndMs": 2711,
+          "retrievalMs": 549
+        },
+        {
+          "id": "merapi-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which identifier do I put on an incident when the Merapi read copy falls behind?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "When the Merapi read replica (read copy) falls behind, you should use the incident code **MRP_LAG_319**. This is because the dashboard only reports delays specifically for read replicas [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "merapi",
+              "score": 0.7115010487289828
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "merapi"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 991,
+          "endToEndMs": 3155,
+          "retrievalMs": 549
+        },
+        {
+          "id": "atlas-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What is the queue for failed Atlas document imports?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "The queue for failed Atlas document imports is `cedar-quarantine` [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.8189764510975167
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 980,
+          "endToEndMs": 1867,
+          "retrievalMs": 546
+        },
+        {
+          "id": "atlas-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Ke antrean mana pekerjaan impor dokumen Atlas yang gagal masuk?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "Pekerjaan impor dokumen Atlas yang gagal disimpan dalam antrean bernama **cedar-quarantine** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.7220791313553944
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 990,
+          "endToEndMs": 2220,
+          "retrievalMs": 554
+        },
+        {
+          "id": "atlas-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Where do dropped Atlas ingest jobs end up when they need quarantine?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "Dropped Atlas ingest jobs that require quarantine are stored in the `cedar-quarantine` queue [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.7121322367230728
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 629,
+          "endToEndMs": 1735,
+          "retrievalMs": 547
+        },
+        {
+          "id": "kerinci-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Berapa hari arsip diagnostik Kerinci disimpan?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Arsip diagnostik Kerinci disimpan selama 37 hari sebelum dihapus, sesuai dengan aturan yang berlaku untuk arsip diagnostik yang sudah ditutup [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "kerinci",
+              "score": 0.871167685722342
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "kerinci"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1002,
+          "endToEndMs": 2610,
+          "retrievalMs": 544
+        },
+        {
+          "id": "kerinci-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "How many days does Kerinci retain historical diagnostics?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Based on the provided information, Kerinci retains closed diagnostic archives for **37 days** before they are deleted [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "kerinci",
+              "score": 0.7121845483779907
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "kerinci"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 969,
+          "endToEndMs": 2211,
+          "retrievalMs": 544
+        },
+        {
+          "id": "kerinci-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Kapan arsip Kerinci yang berisi hasil diagnosis dibuang, dihitung dalam hari?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Berdasarkan data yang tersedia, arsip diagnostik Kerinci disimpan selama **37 hari** sebelum dihapus. Aturan ini berlaku khusus untuk arsip diagnostik yang sudah ditutup [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "kerinci",
+              "score": 0.7592133427135157
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "kerinci"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 631,
+          "endToEndMs": 2518,
+          "retrievalMs": 547
+        },
+        {
+          "id": "nuri-1",
+          "language": "en",
+          "group": "literal",
+          "question": "When does the regular Nuri deployment window start in WIB?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "The regular Nuri deployment window starts at 21:40 WIB [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.8823093438836741
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 992,
+          "endToEndMs": 1876,
+          "retrievalMs": 551
+        },
+        {
+          "id": "nuri-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Jam berapa jadwal deploy rutin Nuri dimulai dalam WIB?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "Jadwal deploy rutin Nuri dimulai pada pukul 21:40 WIB [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.7699280610659144
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 970,
+          "endToEndMs": 1897,
+          "retrievalMs": 548
+        },
+        {
+          "id": "nuri-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "At what local time can I begin the scheduled rollout for Nuri?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "You can begin the scheduled rollout for Nuri at **21:40 WIB** (Western Indonesian Time). This is the start of the regular deployment window for the Nuri dashboard service [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.7501586899208635
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 639,
+          "endToEndMs": 2605,
+          "retrievalMs": 556
+        },
+        {
+          "id": "biru-old-1",
+          "language": "id",
+          "group": "conflict",
+          "question": "Sebutkan lokasi Ruang Biru menurut catatan Januari saja.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "Menurut catatan Januari, lokasi Ruang Biru adalah **Gedung Kenanga** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.7841345644197713
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.7257440955333824
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-old"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1025,
+          "endToEndMs": 1999,
+          "retrievalMs": 556
+        },
+        {
+          "id": "biru-old-2",
+          "language": "en",
+          "group": "conflict",
+          "question": "Where was Ruang Biru listed in January? Give the January location only.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "In January, Ruang Biru was listed at **Gedung Kenanga** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.7059228805922757
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.6014582752312354
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-old"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1010,
+          "endToEndMs": 1922,
+          "retrievalMs": 549
+        },
+        {
+          "id": "biru-old-3",
+          "language": "id",
+          "group": "conflict",
+          "question": "Ambil alamat yang berlaku untuk Ruang Biru di Januari saja.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "Berdasarkan catatan Januari, alamat yang berlaku untuk Ruang Biru saat itu adalah **Gedung Kenanga** [S1].\n\nNamun, perlu dicatat bahwa lokasi ini sudah diganti oleh keputusan pada bulan April menjadi Gedung Teratai [S2].",
+          "correct": false,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.7363448801349026
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.7006467998413337
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-old",
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1017,
+          "endToEndMs": 3470,
+          "retrievalMs": 543
+        },
+        {
+          "id": "biru-new-1",
+          "language": "id",
+          "group": "conflict",
+          "question": "Di mana lokasi aktif Ruang Biru menurut keputusan April? Beri lokasi aktif saja.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Gedung Teratai [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-new",
+              "score": 0.841158013481857
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.6502477899563003
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1035,
+          "endToEndMs": 1509,
+          "retrievalMs": 550
+        },
+        {
+          "id": "biru-new-2",
+          "language": "en",
+          "group": "conflict",
+          "question": "Where is Ruang Biru now, following the April decision? Give the current location only.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Following the April decision, the active location for Ruang Biru is Gedung Teratai [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-new",
+              "score": 0.7477505953460697
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.638689796963652
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1006,
+          "endToEndMs": 1958,
+          "retrievalMs": 547
+        },
+        {
+          "id": "biru-new-3",
+          "language": "id",
+          "group": "conflict",
+          "question": "Sebutkan gedung baru Ruang Biru mulai April saja.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Mulai April, gedung baru yang digunakan untuk Ruang Biru adalah **Gedung Teratai**, menggantikan lokasi sebelumnya di Gedung Kenanga [S1].",
+          "correct": false,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-new",
+              "score": 0.7630768277094871
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.6540911782465465
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 636,
+          "endToEndMs": 2123,
+          "retrievalMs": 548
+        },
+        {
+          "id": "rimba-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What file format does the synthetic Rimba report use? Give one format.",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "The synthetic Rimba report uses the TSV (Tab-Separated Values) file format [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "rimba",
+              "score": 0.8509702682495117
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "rimba"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 984,
+          "endToEndMs": 2048,
+          "retrievalMs": 546
+        },
+        {
+          "id": "rimba-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Format berkas apa yang dipakai saat mengekspor Rimba? Jawab satu format.",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "Filikasi yang digunakan saat mengekspor Rimba adalah TSV [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "rimba",
+              "score": 0.7395274639129639
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "rimba"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 969,
+          "endToEndMs": 1811,
+          "retrievalMs": 541
+        },
+        {
+          "id": "rimba-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which extension should I look for when downloading a Rimba export?",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "When downloading a Rimba export, you should look for the **.tsv** extension. This is because the synthetic Rimba report is exported as TSV (Tab-Separated Values) [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "rimba",
+              "score": 0.7397801941436732
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "rimba"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 650,
+          "endToEndMs": 2614,
+          "retrievalMs": 559
+        },
+        {
+          "id": "notifier-1",
+          "language": "en",
+          "group": "identifier",
+          "question": "Which worker matches NTFR_701? Give one worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Violet"
+          ],
+          "answer": "NTFR_701 refers to the Violet worker [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notifier",
+              "score": 0.6096556884666057
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notifier"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 987,
+          "endToEndMs": 1693,
+          "retrievalMs": 553
+        },
+        {
+          "id": "notifier-2",
+          "language": "id",
+          "group": "identifier",
+          "question": "Worker apa yang terkait NTFR_710? Sebut satu worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Amber"
+          ],
+          "answer": "Berdasarkan data yang tersedia, kode error **NTFR_710** merujuk pada **Amber worker**.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notifier",
+              "score": 0.576101439479057
+            }
+          ],
+          "recall": 1,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 987,
+          "endToEndMs": 2178,
+          "retrievalMs": 554
+        },
+        {
+          "id": "notifier-3",
+          "language": "id",
+          "group": "identifier",
+          "question": "Notif error NTFR_701 menunjuk ke worker mana? Sebut satu worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Violet"
+          ],
+          "answer": "Error NTFR_701 merujuk pada worker **Violet** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notifier",
+              "score": 0.7335668266028703
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notifier"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 639,
+          "endToEndMs": 1538,
+          "retrievalMs": 551
+        },
+        {
+          "id": "storage-1",
+          "language": "en",
+          "group": "identifier",
+          "question": "Which cache holds ark-XQZ-743? Give one name.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "North Cache"
+          ],
+          "answer": "The artifact identifier ark-XQZ-743 is held in the North Cache [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "storage",
+              "score": 0.5457370389339056
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "storage"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 999,
+          "endToEndMs": 1958,
+          "retrievalMs": 557
+        },
+        {
+          "id": "storage-2",
+          "language": "id",
+          "group": "identifier",
+          "question": "Cache untuk ark-XQZ-734 namanya apa? Beri satu nama.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "South Cache"
+          ],
+          "answer": "Cache untuk ark-XQZ-734 adalah South Cache [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "storage",
+              "score": 0.46475371298238277
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "storage"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 987,
+          "endToEndMs": 1766,
+          "retrievalMs": 549
+        },
+        {
+          "id": "storage-3",
+          "language": "en",
+          "group": "identifier",
+          "question": "Look up ark-XQZ-734 and return its cache only.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "South Cache"
+          ],
+          "answer": "Based on the provided reference data, artifact identifier **ark-XQZ-734** addresses the **South Cache**.\n\nHowever, the reference data does not contain the specific contents or location details of the cache itself, only the identifier's association with the South Cache [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "storage",
+              "score": 0.46439959002732034
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "storage"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 644,
+          "endToEndMs": 3658,
+          "retrievalMs": 543
+        },
+        {
+          "id": "editor-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Tema apa yang biasa saya pakai di editor kode?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "Anda biasanya menggunakan tema **Midnight Plum** untuk editor kode Anda. [S1]",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "editor",
+              "score": 0.6900850719162791
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "editor"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 952,
+          "endToEndMs": 1827,
+          "retrievalMs": 543
+        },
+        {
+          "id": "editor-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "What visual theme do I use in my code editor?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "You always use the **Midnight Plum** theme for your code editor [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "editor",
+              "score": 0.5213527964739334
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "editor"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 961,
+          "endToEndMs": 1805,
+          "retrievalMs": 550
+        },
+        {
+          "id": "editor-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Kalau saya menyiapkan IDE baru, skema tampilan favorit saya apa namanya?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "Halo! Saya siap membantu Anda merancang atau memilih skema tampilan untuk IDE (Integrated Development Environment) baru Anda.\n\nNamun, sebelum saya memberikan rekomendasi spesifik, ada beberapa hal yang perlu kita klarifikasi agar hasilnya sesuai dengan kebutuhan Anda:\n\n1.  **Bahasa Preferensi:** Apakah Anda ingin rekomendasi dalam bahasa Indonesia atau Inggris?\n2.  **Konteks \"Skema Tampilan\":** Apakah yang Anda maksud adalah:\n    *   **Tema Warna (Color Theme):** Kombinasi warna latar belakang, teks, dan sintaksis (misalnya: *Dracula*, *One Dark Pro*, *",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 649,
+          "endToEndMs": 6413,
+          "retrievalMs": 549
+        },
+        {
+          "id": "meeting-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What day do I prefer for recurring architecture meetings?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "You prefer recurring architecture meetings on Thursday mornings [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "meeting",
+              "score": 0.8966884222646332
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "meeting"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1001,
+          "endToEndMs": 1551,
+          "retrievalMs": 550
+        },
+        {
+          "id": "meeting-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Hari apa pilihan saya untuk rapat arsitektur rutin?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "Pilihan Anda untuk rapat arsitektur rutin adalah hari Kamis pagi [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "meeting",
+              "score": 0.6699597045719258
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "meeting"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 974,
+          "endToEndMs": 1789,
+          "retrievalMs": 561
+        },
+        {
+          "id": "meeting-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which weekday should I block out for our regular design reviews about architecture?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "Based on your preference, you should block out **Thursday mornings** for your regular design reviews about architecture [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "meeting",
+              "score": 0.6719530033995291
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "meeting"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 966,
+          "endToEndMs": 2072,
+          "retrievalMs": 546
+        },
+        {
+          "id": "ticket-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Label apa yang saya pasang pada tiket siap ditinjau?",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "Anda menandai tiket yang siap ditinjau dengan label **ulas-bambu** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "ticket",
+              "score": 0.776492741526044
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "ticket"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 976,
+          "endToEndMs": 1909,
+          "retrievalMs": 546
+        },
+        {
+          "id": "ticket-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "What label do I put on tickets ready for review?",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "You should mark tickets ready for review with the label **ulas-bambu** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "ticket",
+              "score": 0.520890474319458
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "ticket"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 961,
+          "endToEndMs": 1853,
+          "retrievalMs": 547
+        },
+        {
+          "id": "ticket-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Sebutkan tag yang menandakan tiket sudah siap dibaca reviewer.",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "Tag yang menandakan tiket sudah siap ditinjau adalah **ulas-bambu** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "ticket",
+              "score": 0.6787395488088946
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "ticket"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 964,
+          "endToEndMs": 1844,
+          "retrievalMs": 544
+        },
+        {
+          "id": "notes-1",
+          "language": "en",
+          "group": "literal",
+          "question": "Which notebook do I use for workshop summaries?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "You use the **Paper Finch** notebook to save all workshop summaries [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.803573739315646
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 969,
+          "endToEndMs": 1761,
+          "retrievalMs": 547
+        },
+        {
+          "id": "notes-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Di buku catatan mana saya menyimpan rangkuman lokakarya?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "Anda menyimpan semua ringkasan lokakarya di buku catatan **Paper Finch** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.6761188893176497
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 986,
+          "endToEndMs": 1983,
+          "retrievalMs": 558
+        },
+        {
+          "id": "notes-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Where should a recap from a training workshop go in my notes?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "Based on your saved memories, you should save all workshop summaries (including recaps from training workshops) under the **Paper Finch notebook** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.737087325031322
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 637,
+          "endToEndMs": 2107,
+          "retrievalMs": 544
+        },
+        {
+          "id": "unknown-1",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Berapa biaya pilot Proyek Selasih? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Saya tidak dapat menemukan informasi mengenai biaya pilot Proyek Selasih dalam data yang tersedia [S1]. Data tersebut hanya menyebutkan bahwa pilot proyek menggunakan label rilis LENTERA-5729 dan semua skenario demo bersifat sintetis serta dijalankan di lingkungan lokal.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.7735138861553547
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1007,
+          "endToEndMs": 3342,
+          "retrievalMs": 549
+        },
+        {
+          "id": "unknown-2",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "Who owns the Nuri dashboard? If the answer is unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I could not find information about who owns the Nuri dashboard in the provided references [S1]. The available data only mentions the deployment window and that the window covers the service.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.592739659331431
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 995,
+          "endToEndMs": 2666,
+          "retrievalMs": 551
+        },
+        {
+          "id": "unknown-3",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Apa label rilis Pesisir? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Maaf, saya tidak tahu. Data mengenai \"Pesisir\" dan label rilisnya tidak tersedia dalam pengetahuan saya saat ini. Kemungkinan besar istilah tersebut merujuk pada proyek spesifik, produk lokal, atau konteks yang belum terdokumentasi secara umum di sumber data publik yang saya akses.",
+          "correct": true,
+          "sources": [],
+          "recall": null,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 643,
+          "endToEndMs": 3298,
+          "retrievalMs": 569
+        },
+        {
+          "id": "unknown-4",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "What security retention period was assigned to Atlas? If unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I could not find information regarding the specific security retention period assigned to Atlas in the provided reference data [S1]. The available information only mentions that failed import jobs are stored in a queue called `cedar-quarantine` and successful imports are stored separately.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.5548090008015046
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1005,
+          "endToEndMs": 3358,
+          "retrievalMs": 544
+        },
+        {
+          "id": "unknown-5",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Siapa penanggung jawab Ruang Biru? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Maaf, saya tidak dapat menemukan informasi mengenai siapa penanggung jawab Ruang Biru dalam data yang tersedia. Data tersebut hanya menyebutkan perubahan lokasi dari Gedung Kenanga ke Gedung Teratai [S1][S2].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.6315751263968754
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.6174502372741744
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "biru-old",
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1024,
+          "endToEndMs": 2987,
+          "retrievalMs": 559
+        },
+        {
+          "id": "unknown-6",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "Which notebook holds my personal finance records? If unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I could not find information about which notebook holds your personal finance records in the provided saved memories or available data. The only stored fact indicates that workshop summaries are saved under the Paper Finch notebook [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.6671081781387329
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 911,
+          "endToEndMs": 2820,
+          "retrievalMs": 803
+        }
+      ]
+    },
+    "hybrid": {
+      "aggregate": {
+        "cases": 48,
+        "recallAt5": 0.9761904761904762,
+        "answerAccuracy": 0.9285714285714286,
+        "abstentionAccuracy": 1,
+        "correctWithSourceCitation": 0.9047619047619048,
+        "invalidCitationRate": 0,
+        "ttftP95Ms": 1043,
+        "endToEndP95Ms": 3606,
+        "retrievalP95Ms": 561
+      },
+      "slices": {
+        "id": {
+          "cases": 24,
+          "recallAt5": 0.9523809523809523,
+          "answerAccuracy": 0.8571428571428571,
+          "abstentionAccuracy": 1,
+          "correctWithSourceCitation": 0.8095238095238095,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1066,
+          "endToEndP95Ms": 3606,
+          "retrievalP95Ms": 561
+        },
+        "literal": {
+          "cases": 10,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 1,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1036,
+          "endToEndP95Ms": 2293,
+          "retrievalP95Ms": 558
+        },
+        "en": {
+          "cases": 24,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": 1,
+          "correctWithSourceCitation": 1,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1020,
+          "endToEndP95Ms": 3262,
+          "retrievalP95Ms": 560
+        },
+        "cross-language": {
+          "cases": 10,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 1,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1066,
+          "endToEndP95Ms": 2481,
+          "retrievalP95Ms": 575
+        },
+        "paraphrase": {
+          "cases": 10,
+          "recallAt5": 0.9,
+          "answerAccuracy": 0.9,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0.9,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1043,
+          "endToEndP95Ms": 6855,
+          "retrievalP95Ms": 561
+        },
+        "conflict": {
+          "cases": 6,
+          "recallAt5": 1,
+          "answerAccuracy": 0.6666666666666666,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0.6666666666666666,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1180,
+          "endToEndP95Ms": 3606,
+          "retrievalP95Ms": 561
+        },
+        "identifier": {
+          "cases": 6,
+          "recallAt5": 1,
+          "answerAccuracy": 1,
+          "abstentionAccuracy": null,
+          "correctWithSourceCitation": 0.8333333333333334,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1000,
+          "endToEndP95Ms": 3709,
+          "retrievalP95Ms": 558
+        },
+        "unanswerable": {
+          "cases": 6,
+          "recallAt5": null,
+          "answerAccuracy": null,
+          "abstentionAccuracy": 1,
+          "correctWithSourceCitation": null,
+          "invalidCitationRate": 0,
+          "ttftP95Ms": 1029,
+          "endToEndP95Ms": 3470,
+          "retrievalP95Ms": 561
+        }
+      },
+      "results": [
+        {
+          "id": "selasih-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Apa label rilis pilot Proyek Selasih?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "Label rilis pilot Proyek Selasih adalah **LENTERA-5729** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "ticket",
+              "score": 0.045454545454545456
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1004,
+          "endToEndMs": 1966,
+          "retrievalMs": 554
+        },
+        {
+          "id": "selasih-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "Which release label was assigned to the Selasih pilot?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "The release label assigned to the Selasih pilot is **LENTERA-5729** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "ticket",
+              "score": 0.045454545454545456
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 997,
+          "endToEndMs": 2119,
+          "retrievalMs": 550
+        },
+        {
+          "id": "selasih-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Untuk memberi tanda pada versi uji coba Selasih, label apa yang dipakai?",
+          "expectedSources": [
+            "selasih"
+          ],
+          "expectedAnswers": [
+            "LENTERA-5729"
+          ],
+          "answer": "Untuk memberi tanda pada versi uji coba (pilot) Proyek Selasih, label yang dipakai adalah **LENTERA-5729** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "ticket",
+              "score": 0.08893280632411067
+            },
+            {
+              "id": "S3",
+              "key": "biru-new",
+              "score": 0.045454545454545456
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1043,
+          "endToEndMs": 2566,
+          "retrievalMs": 557
+        },
+        {
+          "id": "merapi-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What is the incident code for Merapi replication lag?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "The incident code for Merapi replication lag is **MRP_LAG_319** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "merapi",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "merapi"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 637,
+          "endToEndMs": 1686,
+          "retrievalMs": 555
+        },
+        {
+          "id": "merapi-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Apa kode insiden kalau replika baca Merapi terlambat?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "Kode insiden ketika replika baca (read replica) Merapi terlambat adalah **MRP_LAG_319** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "merapi",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "editor",
+              "score": 0.045454545454545456
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "merapi"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 988,
+          "endToEndMs": 2481,
+          "retrievalMs": 549
+        },
+        {
+          "id": "merapi-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which identifier do I put on an incident when the Merapi read copy falls behind?",
+          "expectedSources": [
+            "merapi"
+          ],
+          "expectedAnswers": [
+            "MRP_LAG_319"
+          ],
+          "answer": "When the Merapi read replica is delayed, you should use the incident code **MRP_LAG_319**. This information is based on the Merapi read replica runbook [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "merapi",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "storage",
+              "score": 0.045454545454545456
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "merapi"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1015,
+          "endToEndMs": 2951,
+          "retrievalMs": 547
+        },
+        {
+          "id": "atlas-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What is the queue for failed Atlas document imports?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "The queue for failed Atlas document imports is `cedar-quarantine` [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 625,
+          "endToEndMs": 1527,
+          "retrievalMs": 544
+        },
+        {
+          "id": "atlas-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Ke antrean mana pekerjaan impor dokumen Atlas yang gagal masuk?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "Pekerjaan impor dokumen Atlas yang gagal disimpan dalam antrean bernama **cedar-quarantine** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 626,
+          "endToEndMs": 1864,
+          "retrievalMs": 548
+        },
+        {
+          "id": "atlas-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Where do dropped Atlas ingest jobs end up when they need quarantine?",
+          "expectedSources": [
+            "atlas"
+          ],
+          "expectedAnswers": [
+            "cedar-quarantine"
+          ],
+          "answer": "Dropped Atlas ingest jobs that require quarantine are stored in the `cedar-quarantine` queue [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 998,
+          "endToEndMs": 2118,
+          "retrievalMs": 559
+        },
+        {
+          "id": "kerinci-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Berapa hari arsip diagnostik Kerinci disimpan?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Arsip diagnostik Kerinci disimpan selama 37 hari sebelum dihapus, sesuai dengan aturan yang berlaku untuk arsip diagnostik yang sudah ditutup [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "kerinci",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "kerinci"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 629,
+          "endToEndMs": 2293,
+          "retrievalMs": 555
+        },
+        {
+          "id": "kerinci-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "How many days does Kerinci retain historical diagnostics?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Based on the provided information, Kerinci retains closed diagnostic archives for **37 days** before they are deleted [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "kerinci",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "kerinci"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 621,
+          "endToEndMs": 1939,
+          "retrievalMs": 547
+        },
+        {
+          "id": "kerinci-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Kapan arsip Kerinci yang berisi hasil diagnosis dibuang, dihitung dalam hari?",
+          "expectedSources": [
+            "kerinci"
+          ],
+          "expectedAnswers": [
+            "37"
+          ],
+          "answer": "Berdasarkan data yang tersedia, arsip diagnostik Kerinci disimpan selama **37 hari** sebelum dihapus. Aturan ini berlaku khusus untuk arsip diagnostik yang sudah ditutup [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "kerinci",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "kerinci"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 998,
+          "endToEndMs": 2906,
+          "retrievalMs": 549
+        },
+        {
+          "id": "nuri-1",
+          "language": "en",
+          "group": "literal",
+          "question": "When does the regular Nuri deployment window start in WIB?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "The regular Nuri deployment window starts at 21:40 WIB [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 633,
+          "endToEndMs": 1509,
+          "retrievalMs": 558
+        },
+        {
+          "id": "nuri-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Jam berapa jadwal deploy rutin Nuri dimulai dalam WIB?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "Jadwal deploy rutin Nuri dimulai pada pukul 21:40 WIB [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 636,
+          "endToEndMs": 1570,
+          "retrievalMs": 560
+        },
+        {
+          "id": "nuri-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "At what local time can I begin the scheduled rollout for Nuri?",
+          "expectedSources": [
+            "nuri"
+          ],
+          "expectedAnswers": [
+            "21:40"
+          ],
+          "answer": "You can begin the scheduled rollout for Nuri at **21:40 WIB** (Western Indonesian Time). This is the start of the regular deployment window for the Nuri dashboard service [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 995,
+          "endToEndMs": 2943,
+          "retrievalMs": 555
+        },
+        {
+          "id": "biru-old-1",
+          "language": "id",
+          "group": "conflict",
+          "question": "Sebutkan lokasi Ruang Biru menurut catatan Januari saja.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "Menurut catatan Januari, lokasi Ruang Biru adalah **Gedung Kenanga** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.09307359307359307
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-old"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 626,
+          "endToEndMs": 1622,
+          "retrievalMs": 549
+        },
+        {
+          "id": "biru-old-2",
+          "language": "en",
+          "group": "conflict",
+          "question": "Where was Ruang Biru listed in January? Give the January location only.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "In January, Ruang Biru was listed at **Gedung Kenanga** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.09307359307359307
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-old"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 620,
+          "endToEndMs": 1527,
+          "retrievalMs": 552
+        },
+        {
+          "id": "biru-old-3",
+          "language": "id",
+          "group": "conflict",
+          "question": "Ambil alamat yang berlaku untuk Ruang Biru di Januari saja.",
+          "expectedSources": [
+            "biru-old"
+          ],
+          "expectedAnswers": [
+            "Gedung Kenanga"
+          ],
+          "answer": "Berdasarkan catatan Januari, lokasi Gedung Kenanga dicantumkan sebagai lokasi Ruang Biru pada waktu itu [S1]. Namun, perlu diingat bahwa catatan ini telah digantikan oleh keputusan April yang menetapkan lokasi aktif menjadi Gedung Teratai [S2].",
+          "correct": false,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S3",
+              "key": "kerinci",
+              "score": 0.043478260869565216
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-old",
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1180,
+          "endToEndMs": 3606,
+          "retrievalMs": 550
+        },
+        {
+          "id": "biru-new-1",
+          "language": "id",
+          "group": "conflict",
+          "question": "Di mana lokasi aktif Ruang Biru menurut keputusan April? Beri lokasi aktif saja.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Gedung Teratai [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-new",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.09090909090909091
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 639,
+          "endToEndMs": 1098,
+          "retrievalMs": 561
+        },
+        {
+          "id": "biru-new-2",
+          "language": "en",
+          "group": "conflict",
+          "question": "Where is Ruang Biru now, following the April decision? Give the current location only.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Following the April decision, the active location for Ruang Biru is Gedung Teratai [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-new",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.09090909090909091
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 632,
+          "endToEndMs": 1607,
+          "retrievalMs": 553
+        },
+        {
+          "id": "biru-new-3",
+          "language": "id",
+          "group": "conflict",
+          "question": "Sebutkan gedung baru Ruang Biru mulai April saja.",
+          "expectedSources": [
+            "biru-new"
+          ],
+          "expectedAnswers": [
+            "Gedung Teratai"
+          ],
+          "answer": "Mulai April, gedung baru yang digunakan untuk Ruang Biru adalah **Gedung Teratai**, menggantikan lokasi sebelumnya di Gedung Kenanga [S1].",
+          "correct": false,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-new",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.09090909090909091
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1015,
+          "endToEndMs": 2477,
+          "retrievalMs": 549
+        },
+        {
+          "id": "rimba-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What file format does the synthetic Rimba report use? Give one format.",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "The synthetic Rimba report uses the TSV (Tab-Separated Values) file format [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "rimba",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "rimba"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 610,
+          "endToEndMs": 1681,
+          "retrievalMs": 543
+        },
+        {
+          "id": "rimba-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Format berkas apa yang dipakai saat mengekspor Rimba? Jawab satu format.",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "Filikasi yang digunakan saat mengekspor Rimba adalah TSV [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "rimba",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "rimba"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 617,
+          "endToEndMs": 1481,
+          "retrievalMs": 546
+        },
+        {
+          "id": "rimba-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which extension should I look for when downloading a Rimba export?",
+          "expectedSources": [
+            "rimba"
+          ],
+          "expectedAnswers": [
+            "TSV"
+          ],
+          "answer": "When downloading a Rimba export, you should look for the **.tsv** extension. This is because the synthetic Rimba report is exported as TSV (Tab-Separated Values) [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "rimba",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "rimba"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 998,
+          "endToEndMs": 2978,
+          "retrievalMs": 551
+        },
+        {
+          "id": "notifier-1",
+          "language": "en",
+          "group": "identifier",
+          "question": "Which worker matches NTFR_701? Give one worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Violet"
+          ],
+          "answer": "NTFR_701 refers to the Violet worker [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notifier",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notifier"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 628,
+          "endToEndMs": 1386,
+          "retrievalMs": 550
+        },
+        {
+          "id": "notifier-2",
+          "language": "id",
+          "group": "identifier",
+          "question": "Worker apa yang terkait NTFR_710? Sebut satu worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Amber"
+          ],
+          "answer": "Berdasarkan data yang tersedia, kode error **NTFR_710** merujuk pada **Amber worker**.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notifier",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 632,
+          "endToEndMs": 1766,
+          "retrievalMs": 550
+        },
+        {
+          "id": "notifier-3",
+          "language": "id",
+          "group": "identifier",
+          "question": "Notif error NTFR_701 menunjuk ke worker mana? Sebut satu worker.",
+          "expectedSources": [
+            "notifier"
+          ],
+          "expectedAnswers": [
+            "Violet"
+          ],
+          "answer": "Error NTFR_701 merujuk pada worker **Violet** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notifier",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notifier"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 994,
+          "endToEndMs": 1881,
+          "retrievalMs": 546
+        },
+        {
+          "id": "storage-1",
+          "language": "en",
+          "group": "identifier",
+          "question": "Which cache holds ark-XQZ-743? Give one name.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "North Cache"
+          ],
+          "answer": "The artifact identifier ark-XQZ-743 is held in the North Cache [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "storage",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "storage"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 354,
+          "endToEndMs": 1300,
+          "retrievalMs": 289
+        },
+        {
+          "id": "storage-2",
+          "language": "id",
+          "group": "identifier",
+          "question": "Cache untuk ark-XQZ-734 namanya apa? Beri satu nama.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "South Cache"
+          ],
+          "answer": "Cache untuk ark-XQZ-734 adalah South Cache [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "storage",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "storage"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 637,
+          "endToEndMs": 1420,
+          "retrievalMs": 558
+        },
+        {
+          "id": "storage-3",
+          "language": "en",
+          "group": "identifier",
+          "question": "Look up ark-XQZ-734 and return its cache only.",
+          "expectedSources": [
+            "storage"
+          ],
+          "expectedAnswers": [
+            "South Cache"
+          ],
+          "answer": "Based on the provided reference data, artifact identifier **ark-XQZ-734** addresses the **South Cache**.\n\nHowever, the reference data does not contain the specific contents or location details of the cache itself, only the identifier's association with the South Cache [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "storage",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "storage"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1000,
+          "endToEndMs": 3709,
+          "retrievalMs": 545
+        },
+        {
+          "id": "editor-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Tema apa yang biasa saya pakai di editor kode?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "Anda biasanya menggunakan tema **Midnight Plum** untuk editor kode Anda. [S1]",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "editor",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "editor"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 637,
+          "endToEndMs": 1539,
+          "retrievalMs": 549
+        },
+        {
+          "id": "editor-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "What visual theme do I use in my code editor?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "You always use the **Midnight Plum** theme for your code editor [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "editor",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S2",
+              "key": "merapi",
+              "score": 0.047619047619047616
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "editor"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1020,
+          "endToEndMs": 1852,
+          "retrievalMs": 551
+        },
+        {
+          "id": "editor-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Kalau saya menyiapkan IDE baru, skema tampilan favorit saya apa namanya?",
+          "expectedSources": [
+            "editor"
+          ],
+          "expectedAnswers": [
+            "Midnight Plum"
+          ],
+          "answer": "Halo! Saya siap membantu Anda merancang atau memilih skema tampilan untuk IDE (Integrated Development Environment) baru Anda.\n\nNamun, sebelum saya memberikan rekomendasi spesifik, ada beberapa hal yang perlu kita klarifikasi agar hasilnya sesuai dengan kebutuhan Anda:\n\n1.  **Bahasa Preferensi:** Apakah Anda ingin rekomendasi dalam bahasa Indonesia atau Inggris?\n2.  **Konteks \"Skema Tampilan\":** Apakah yang Anda maksud adalah:\n    *   **Tema Warna (Color Theme):** Kombinasi warna latar belakang, teks, dan sintaksis (misalnya: *Dracula*, *One Dark Pro*, *",
+          "correct": false,
+          "sources": [],
+          "recall": 0,
+          "citedSources": [],
+          "invalidCitations": [],
+          "ttftMs": 802,
+          "endToEndMs": 6855,
+          "retrievalMs": 544
+        },
+        {
+          "id": "meeting-1",
+          "language": "en",
+          "group": "literal",
+          "question": "What day do I prefer for recurring architecture meetings?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "You prefer recurring architecture meetings on Thursday mornings [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "meeting",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "meeting"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 630,
+          "endToEndMs": 1185,
+          "retrievalMs": 549
+        },
+        {
+          "id": "meeting-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Hari apa pilihan saya untuk rapat arsitektur rutin?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "Pilihan Anda untuk rapat arsitektur rutin adalah pada **Kamis pagi** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "meeting",
+              "score": 0.047619047619047616
+            },
+            {
+              "id": "S2",
+              "key": "kerinci",
+              "score": 0.047619047619047616
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "meeting"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1042,
+          "endToEndMs": 1948,
+          "retrievalMs": 575
+        },
+        {
+          "id": "meeting-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Which weekday should I block out for our regular design reviews about architecture?",
+          "expectedSources": [
+            "meeting"
+          ],
+          "expectedAnswers": [
+            "Thursday",
+            "Kamis"
+          ],
+          "answer": "You should block out **Thursday mornings** for your regular design reviews about architecture, as you prefer recurring architecture meetings at that time [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "meeting",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S2",
+              "key": "nuri",
+              "score": 0.047619047619047616
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "meeting"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1025,
+          "endToEndMs": 2331,
+          "retrievalMs": 561
+        },
+        {
+          "id": "ticket-1",
+          "language": "id",
+          "group": "literal",
+          "question": "Label apa yang saya pasang pada tiket siap ditinjau?",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "Anda menandai tiket yang siap ditinjau dengan label **ulas-bambu** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "ticket",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.045454545454545456
+            },
+            {
+              "id": "S3",
+              "key": "selasih",
+              "score": 0.043478260869565216
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "ticket"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1036,
+          "endToEndMs": 1949,
+          "retrievalMs": 546
+        },
+        {
+          "id": "ticket-2",
+          "language": "en",
+          "group": "cross-language",
+          "question": "What label do I put on tickets ready for review?",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "You should mark tickets ready for review with the label **ulas-bambu** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "ticket",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S2",
+              "key": "selasih",
+              "score": 0.047619047619047616
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "ticket"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1016,
+          "endToEndMs": 2021,
+          "retrievalMs": 549
+        },
+        {
+          "id": "ticket-3",
+          "language": "id",
+          "group": "paraphrase",
+          "question": "Sebutkan tag yang menandakan tiket sudah siap dibaca reviewer.",
+          "expectedSources": [
+            "ticket"
+          ],
+          "expectedAnswers": [
+            "ulas-bambu"
+          ],
+          "answer": "Tag yang menandakan tiket sudah siap ditinjau oleh reviewer adalah **ulas-bambu** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "ticket",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.045454545454545456
+            },
+            {
+              "id": "S3",
+              "key": "kerinci",
+              "score": 0.043478260869565216
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "ticket"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1029,
+          "endToEndMs": 1995,
+          "retrievalMs": 550
+        },
+        {
+          "id": "notes-1",
+          "language": "en",
+          "group": "literal",
+          "question": "Which notebook do I use for workshop summaries?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "You use the **Paper Finch** notebook to save all workshop summaries [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 625,
+          "endToEndMs": 1403,
+          "retrievalMs": 544
+        },
+        {
+          "id": "notes-2",
+          "language": "id",
+          "group": "cross-language",
+          "question": "Di buku catatan mana saya menyimpan rangkuman lokakarya?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "Anda menyimpan semua rangkuman lokakarya di bawah **Paper Finch notebook** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.047619047619047616
+            },
+            {
+              "id": "S2",
+              "key": "biru-old",
+              "score": 0.047619047619047616
+            },
+            {
+              "id": "S3",
+              "key": "biru-new",
+              "score": 0.045454545454545456
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1066,
+          "endToEndMs": 2124,
+          "retrievalMs": 559
+        },
+        {
+          "id": "notes-3",
+          "language": "en",
+          "group": "paraphrase",
+          "question": "Where should a recap from a training workshop go in my notes?",
+          "expectedSources": [
+            "notes"
+          ],
+          "expectedAnswers": [
+            "Paper Finch"
+          ],
+          "answer": "Based on your saved memories, you should save all workshop summaries (including recaps from training workshops) under the **Paper Finch notebook** [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": 1,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 959,
+          "endToEndMs": 2375,
+          "retrievalMs": 543
+        },
+        {
+          "id": "unknown-1",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Berapa biaya pilot Proyek Selasih? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Saya tidak dapat menemukan informasi mengenai biaya pilot Proyek Selasih dalam data yang tersedia [S1]. Data tersebut hanya menyebutkan bahwa pilot proyek menggunakan label rilis LENTERA-5729 dan semua skenario demo bersifat sintetis serta dijalankan di lingkungan lokal.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "selasih"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 632,
+          "endToEndMs": 2954,
+          "retrievalMs": 552
+        },
+        {
+          "id": "unknown-2",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "Who owns the Nuri dashboard? If the answer is unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I could not find information about who owns the Nuri dashboard in the provided references. The available data only mentions that the regular Nuri deployment window starts at 21:40 WIB and covers the Nuri dashboard service [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "nuri",
+              "score": 0.09523809523809523
+            },
+            {
+              "id": "S2",
+              "key": "merapi",
+              "score": 0.045454545454545456
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "nuri"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1011,
+          "endToEndMs": 3262,
+          "retrievalMs": 550
+        },
+        {
+          "id": "unknown-3",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Apa label rilis Pesisir? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Maaf, saya tidak dapat menemukan informasi mengenai label rilis untuk sistem atau laporan bernama \"Pesisir\" dalam data yang tersedia. Data yang ada menyebutkan bahwa CSV digunakan oleh laporan yang tidak terkait bernama Pesisir [S2], tetapi tidak menyebutkan label rilisnya.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "selasih",
+              "score": 0.047619047619047616
+            },
+            {
+              "id": "S2",
+              "key": "rimba",
+              "score": 0.045454545454545456
+            },
+            {
+              "id": "S3",
+              "key": "ticket",
+              "score": 0.043478260869565216
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "rimba"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 1029,
+          "endToEndMs": 3470,
+          "retrievalMs": 561
+        },
+        {
+          "id": "unknown-4",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "What security retention period was assigned to Atlas? If unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I could not find information regarding the specific security retention period assigned to Atlas in the provided reference data [S1]. The available information only mentions that failed import jobs are stored in a queue called `cedar-quarantine` and successful imports are stored separately.",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "atlas",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "atlas"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 635,
+          "endToEndMs": 3034,
+          "retrievalMs": 560
+        },
+        {
+          "id": "unknown-5",
+          "language": "id",
+          "group": "unanswerable",
+          "question": "Siapa penanggung jawab Ruang Biru? Jika data tidak tersedia, bilang tidak tahu.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "Maaf, saya tidak dapat menemukan informasi mengenai siapa penanggung jawab Ruang Biru dalam data yang tersedia. Data tersebut hanya menyebutkan perubahan lokasi dari Gedung Kenanga ke Gedung Teratai [S1][S2].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "biru-old",
+              "score": 0.09307359307359307
+            },
+            {
+              "id": "S2",
+              "key": "biru-new",
+              "score": 0.09307359307359307
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "biru-old",
+            "biru-new"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 641,
+          "endToEndMs": 2596,
+          "retrievalMs": 557
+        },
+        {
+          "id": "unknown-6",
+          "language": "en",
+          "group": "unanswerable",
+          "question": "Which notebook holds my personal finance records? If unknown, say so.",
+          "expectedSources": [],
+          "expectedAnswers": [],
+          "answer": "I could not find information about which notebook holds your personal finance records in the provided saved memories or available data. The only stored fact indicates that workshop summaries are saved under the Paper Finch notebook [S1].",
+          "correct": true,
+          "sources": [
+            {
+              "id": "S1",
+              "key": "notes",
+              "score": 0.09523809523809523
+            }
+          ],
+          "recall": null,
+          "citedSources": [
+            "notes"
+          ],
+          "invalidCitations": [],
+          "ttftMs": 988,
+          "endToEndMs": 2896,
+          "retrievalMs": 551
+        }
+      ]
+    }
+  }
+}

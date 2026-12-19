@@ -1,0 +1,3 @@
+ALTER TYPE "public"."retrieval_method" ADD VALUE 'history';--> statement-breakpoint
+CREATE INDEX "messages_history_search_idx" ON "messages" USING gin (to_tsvector('simple'::regconfig, "content")) WHERE "messages"."status" = 'completed' AND "messages"."role" IN ('user', 'assistant');--> statement-breakpoint
+ALTER TABLE "settings" ADD CONSTRAINT "settings_vector_retrieval_check" CHECK ("settings"."retrieval_method" = 'exact');

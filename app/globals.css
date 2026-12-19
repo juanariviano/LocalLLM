@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-console-base: var(--console-base);
+  --color-console-surface: var(--console-surface);
+  --color-console-panel: var(--console-panel);
+  --color-console-line: var(--console-line);
+  --color-console-frame: var(--console-frame);
+  --color-console-text: var(--console-text);
+  --color-console-muted: var(--console-muted);
+  --color-console-accent: var(--console-accent);
+  --color-console-accent-soft: var(--console-accent-soft);
+  --color-console-action: var(--console-action);
+  --color-console-action-hover: var(--console-action-hover);
+  --color-console-on-action: var(--console-on-action);
+  --color-console-chrome: var(--console-chrome);
+  --color-console-rail: var(--console-rail);
+  --color-console-tertiary: var(--console-tertiary);
+  --color-console-error: var(--console-error);
+}
+
+:root {
+  color-scheme: light;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --workspace-panel-duration: 360ms;
+  --console-code: #101831;
+  --console-base: #FFFFFF;
+  --console-surface: #FEFEFF;
+  --console-panel: #F2F4FC;
+  --console-line: #DEE3F2;
+  --console-frame: #A6AFCD;
+  --console-text: #171C35;
+  --console-muted: #454D69;
+  --console-accent: #1F2EFF;
+  --console-accent-soft: #E9EDFF;
+  --console-action: #1F2EFF;
+  --console-action-hover: #1626D9;
+  --console-on-action: #FFFFFF;
+  --console-error: #9F2840;
+  --console-chrome: #F6F7FE;
+  --console-rail: #EEF1FC;
+  --console-tertiary: #56617A;
+}
+
+:root[data-theme="dark"] {
+  --console-code: #0D142A;
+  color-scheme: dark;
+  --console-base: #131827;
+  --console-surface: #1A2134;
+  --console-panel: #232D46;
+  --console-line: #36425F;
+  --console-frame: #677494;
+  --console-text: #F7F8FF;
+  --console-muted: #C3CBE1;
+  --console-accent: #AAB7FF;
+  --console-accent-soft: #2C386D;
+  --console-action: #1F2EFF;
+  --console-action-hover: #3342FF;
+  --console-on-action: #FFFFFF;
+  --console-error: #FFACB9;
+  --console-chrome: #101526;
+  --console-rail: #1A233B;
+  --console-tertiary: #A5AFCA;
+}
+
+@layer base {
+  ::selection {
+    background: var(--console-action);
+    color: var(--console-on-action);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--console-accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (max-height: 22rem) {
+  body {
+    overflow-y: auto;
+  }
+}
+
+.chat-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--console-frame) transparent;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .theme-option:hover {
+    color: var(--console-accent);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .theme-option {
+    transition: transform 120ms var(--ease-out);
+  }
+
+  .theme-option:active {
+    transform: scale(0.97);
+  }
+
+  :root[data-theme-reveal] :where(*, *::before, *::after) {
+    transition-duration: 0s !important;
+  }
+
+  :root[data-theme-reveal]::view-transition {
+    pointer-events: none;
+  }
+
+  :root[data-theme-reveal]::view-transition-group(root),
+  :root[data-theme-reveal]::view-transition-old(root),
+  :root[data-theme-reveal]::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+
+  :root[data-theme-reveal]::view-transition-new(root) {
+    z-index: 1;
+    animation: theme-reveal 250ms var(--ease-out) both;
+  }
+
+  @keyframes theme-reveal {
+    from { clip-path: circle(0px at var(--theme-reveal-x) var(--theme-reveal-y)); }
+    to { clip-path: circle(var(--theme-reveal-radius) at var(--theme-reveal-x) var(--theme-reveal-y)); }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-workspace-input="pointer"] .workspace-enter {
+    transition: opacity 160ms var(--ease-out), translate 160ms var(--ease-out);
+  }
+
+  @starting-style {
+    [data-workspace-input="pointer"] .workspace-enter {
+      opacity: 0.8;
+      translate: 0 4px;
+    }
+  }
+
+  [data-workspace-input="pointer"] .workspace-press {
+    transition: scale 120ms var(--ease-out), background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+  }
+
+  [data-workspace-input="pointer"] .workspace-press:active:not(:disabled) {
+    scale: 0.97;
+  }
+
+  [data-workspace-input="pointer"] .workspace-switch::before {
+    transition: translate 150ms var(--ease-out);
+  }
+}
+
+.workspace-resizing-panel {
+  inline-size: 0;
+}
+
+.workspace-resizing-panel[data-open="true"] {
+  inline-size: var(--workspace-panel-width);
+}
+
+.chat-context-switch:has(input:focus-visible) {
+  outline: 2px solid var(--console-accent);
+  outline-offset: 2px;
+}
+
+[data-workspace-input="pointer"] .chat-context-trigger:focus-visible,
+[data-workspace-input="pointer"] .chat-context-switch:has(input:focus-visible) {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-workspace-input="pointer"] .workspace-resizing-panel {
+    transition: inline-size var(--workspace-panel-duration) var(--ease-drawer);
+  }
+
+  [data-workspace-input="pointer"] .chat-context-switch {
+    transition-duration: 240ms;
+  }
+
+  @supports (overlay: auto) and (transition-behavior: allow-discrete) {
+    .workspace-drawer {
+      --dialog-offset: translateX(-100%);
+      --dialog-duration: var(--workspace-panel-duration);
+      --dialog-easing: var(--ease-drawer);
+    }
+
+    .chat-context-dialog {
+      --dialog-offset: translateY(12px);
+      --dialog-duration: var(--workspace-panel-duration);
+      --dialog-easing: var(--ease-out);
+    }
+
+    @media (min-width: 40rem) {
+      .chat-context-dialog { --dialog-offset: scale(0.96); }
+    }
+
+    [data-workspace-input="pointer"] .workspace-dialog {
+      opacity: 0;
+      transform: var(--dialog-offset);
+      transition:
+        opacity var(--dialog-duration) var(--dialog-easing),
+        transform var(--dialog-duration) var(--dialog-easing),
+        display var(--dialog-duration) allow-discrete,
+        overlay var(--dialog-duration) allow-discrete;
+    }
+
+    [data-workspace-input="pointer"] .workspace-dialog[open] {
+      opacity: 1;
+      transform: none;
+    }
+
+    [data-workspace-input="pointer"] .workspace-dialog::backdrop {
+      opacity: 0;
+      transition:
+        opacity var(--dialog-duration) var(--dialog-easing),
+        display var(--dialog-duration) allow-discrete,
+        overlay var(--dialog-duration) allow-discrete;
+    }
+
+    [data-workspace-input="pointer"] .workspace-dialog[open]::backdrop {
+      opacity: 1;
+    }
+
+    [data-workspace-input="pointer"] .workspace-dialog:not([open]),
+    [data-workspace-input="pointer"] .workspace-dialog:not([open])::backdrop {
+      pointer-events: none;
+    }
+
+    @starting-style {
+      [data-workspace-input="pointer"] .workspace-dialog[open] {
+        opacity: 0;
+        transform: var(--dialog-offset);
+      }
+
+      [data-workspace-input="pointer"] .workspace-dialog[open]::backdrop {
+        opacity: 0;
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Build output and generated types
+.next/
+out/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Credentials and local data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+*.sql.gz
+/backups/
+
+# Test output and logs
+coverage/
+test-results/
+playwright-report/
+/reports/
+*.log
+*.log.*
+
+# Local design files
+/.design/
+/.stitch/
+/.stitch.json
+*.figcraft
+
+# Local AI development tools
+AGENTS.md
+/.agents/
+/.claude/
+/CLAUDE.md
+/.codex/
+/.cursor/
+/.cursorrules
+/.github/agents/
+/.github/copilot-instructions.md
+/.github/prompts/
+/skills-lock.json
+
+# OS and editor settings
+.DS_Store
+.idea/
+.vscode/
